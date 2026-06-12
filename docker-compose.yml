@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  pdf-downloader-service:
+    build:
+      context: ./pdf-downloader-service
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
